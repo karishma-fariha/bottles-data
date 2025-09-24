@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "brand": "Aquafina",
+    "size": "500ml",
+    "price": 20,
+    "material": "Plastic",
+    "weight": "25g",
+    "usableFor": "1 month",
+    "isSingleUse": true,
+    "img": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Aquafina-Bottle.jpg"
+  },
+  {
+    "id": 2,
+    "brand": "Kinley",
+    "size": "1L",
+    "price": 35,
+    "material": "Plastic",
+    "weight": "35g",
+    "usableFor": "1 month",
+    "isSingleUse": true,
+    "img": "https://5.imimg.com/data5/SELLER/Default/2022/12/JF/MC/HS/118311939/kinley-mineral-water-1l.jpg"
+  },
+  {
+    "id": 3,
+    "brand": "Mum",
+    "size": "1.5L",
+    "price": 50,
+    "material": "Plastic",
+    "weight": "45g",
+    "usableFor": "1.5 months",
+    "isSingleUse": true,
+    "img": "https://www.mumwater.com/wp-content/uploads/2021/09/mum-1.5-liter.jpg"
+  },
+  {
+    "id": 4,
+    "brand": "Fiji",
+    "size": "500ml",
+    "price": 120,
+    "material": "Glass",
+    "weight": "300g",
+    "usableFor": "1 year",
+    "isSingleUse": false,
+    "img": "https://upload.wikimedia.org/wikipedia/commons/2/27/Fiji_Water_bottle.jpg"
+  },
+  {
+    "id": 5,
+    "brand": "Evian",
+    "size": "750ml",
+    "price": 150,
+    "material": "Plastic",
+    "weight": "40g",
+    "usableFor": "2 months",
+    "isSingleUse": true,
+    "img": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Evian_Bottle.jpg"
+  }
+]
